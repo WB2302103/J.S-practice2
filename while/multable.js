@@ -4,13 +4,11 @@ As Ersa is learning now, she wants to explore more and more. Tell Ersa to genera
 
  */
 
-let number=0;
+let number=1;
 let i=1;
-while(i<=10)
+while(i<=5)
 {
-console.log(i);
-number=number*i;
-console.log
+console.log(i*5);
   i++;
 }
 

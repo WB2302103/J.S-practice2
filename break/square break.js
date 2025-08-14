@@ -3,13 +3,10 @@ Write a loop that goes from 1 to 100, but stops (using break) when it encounters
 */
 for(let i=1;i<=100;i++)
 {
-    if(i%2!=0)
+    if(i%4==0)
     {
-      console.log("without 2,4,6: ",i);
+      break;
     }
-    else if(i%2==0)
-    {
-        break;
-    }
+    console.log(i);
     
 }
